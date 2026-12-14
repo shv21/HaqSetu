@@ -54,7 +54,7 @@ export default function AdminDashboard({ lang }) {
               <span className="text-xs font-bold uppercase tracking-wider text-[#123B63]">
                 Aggregated Analytics
               </span>
-              <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#1F2937]">
+              <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#123B63]">
                 Community Impact & Scheme Demographics
               </h1>
               <p className="mt-1 text-xs sm:text-sm text-[#64748B]">

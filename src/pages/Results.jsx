@@ -90,7 +90,7 @@ export default function Results({ lang, profile: propsProfile, onUpdateMatched }
                 </span>
               </div>
 
-              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#1F2937]">
+              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#123B63]">
                 Government Schemes for {profile.fullName || "Citizen"}
               </h1>
 

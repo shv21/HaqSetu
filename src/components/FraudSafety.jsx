@@ -34,7 +34,7 @@ export default function FraudSafety({ lang }) {
           <span className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
             Anti-Fraud Advisory
           </span>
-          <h1 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1F2937]">
+          <h1 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#123B63]">
             {t.safetyTitle}
           </h1>
           <p className="mt-2 text-base text-[#64748B] leading-relaxed">

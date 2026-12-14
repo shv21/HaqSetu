@@ -21,7 +21,7 @@ export default function About({ lang }) {
           <span className="text-xs font-bold uppercase tracking-wider text-[#123B63]">
             Our Mission & Principles
           </span>
-          <h1 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1F2937]">
+          <h1 className="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#123B63]">
             Empowering Every Citizen to Claim What is Rightfully Theirs
           </h1>
           <p className="mt-3 text-base text-[#64748B] leading-relaxed">

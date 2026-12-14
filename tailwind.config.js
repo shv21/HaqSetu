@@ -31,6 +31,11 @@ export default {
           hover: "#D97706",
           light: "#FEF3C7",
         },
+        coral: {
+          DEFAULT: "#EB6E4B",
+          hover: "#DC5E3B",
+          light: "#FEF1EC",
+        },
         surface: {
           DEFAULT: "#F8FAFC",
           card: "#FFFFFF",

@@ -24,7 +24,7 @@ export default function Footer({ lang, setLang }) {
               <div className="flex h-7 w-7 items-center justify-center rounded-md bg-[#123B63] text-white font-bold text-sm">
                 H
               </div>
-              <span className="text-base font-bold text-[#1F2937]">HaqSetu</span>
+              <span className="text-base font-bold text-[#123B63]">HaqSetu</span>
             </div>
             <p className="text-xs text-[#64748B] leading-relaxed">
               A modern, citizen-first scheme discovery engine designed to make welfare benefits understandable, transparent, and accessible to everyone.
